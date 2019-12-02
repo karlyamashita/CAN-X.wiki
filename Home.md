@@ -7,7 +7,7 @@ CAN-X is CAN bus analyzer software that works with ST's [STM32F4-Discovery](http
 CAN-X is still in the development stage. There is more work needed on the software side. 
 * Currently you can receive CAN bus messages.
 * You can change the baud rate by selecting the drop down menu. The BTR box will be filled with the appropriate CAN_BTR value.
-* You can Save the received messages as in a csv file which you can open in Excel. You can clear the received messages window.
+* You can Save the received messages as a CSV file which you can open in Excel. You can clear the received messages window.
 
 ### What is being worked on next
 * Message Editor for Received messages. You'll be able to right click on a message in the Received window and save to the Received messages. Then you'll be able to assign a name to the CAN ID.
