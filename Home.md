@@ -12,4 +12,5 @@ CAN-X is CAN bus analyzer software that works with ST's [STM32F4-Discovery](http
 
 ### The software
 ![CAN-X software screen shot](https://i.imgur.com/BbatLQZm.jpg)
+[Larger view of CAN-X](https://i.imgur.com/BbatLQZh.jpg)
 
