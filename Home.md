@@ -38,8 +38,8 @@ I used Seg1=11 and Seg2=2 throughout all the baud rates. I only change the presc
 I will upload the source code soon after i get the uart debugging finished.
 
 ### Testing
-I have been using SocketCAN on my Linux Laptop using a CAN interface that uses the native can0 network.
-I'm currently using a Python script to send and receive messages at different baud rates. 
+I currently don't have access to the Fire2/VSPY3 so I have been using SocketCAN on my Linux Laptop using a CAN interface that uses the native can0 network.
+I'm currently using a Python script to send and receive messages at different baud rates. Damn this SocketCAN chokes when i try to send messages fast. I need the Fire2!!!! 
 
 
 
