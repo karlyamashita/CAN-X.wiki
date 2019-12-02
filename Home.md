@@ -1,7 +1,7 @@
 Welcome to the CAN-X wiki!
 
 ### About Me
-I'm not a professional Windows programmer but can figure things out. I can design basic testing software to interface products under test, or test jigs.
+I'm not a professional Windows programmer but can figure things out. I can design basic testing software to interface products under test, or test jigs. So if you're asking yourself why am i doing it this certain way, well i don't have tons of experience and haven't been around C# programmers to learn the trick of the trades.
 
 I am actually a bare metal Firmware programmer. I've coded on Microchip PIC 12/16/18,24 and dsPIC33 for 13 years. Then for the last several years I have been programming on ST Arm Cortex-M3/M4 and a little bit on the Freescale Arm Cortex-M?. I'm the guy who has made On-Star interfaces, Steering Wheel Control interfaces, amplifier replacement interfaces or anything to do with CAN bus. I love reverse engineering CAN bus data. I've been using IntrepidCS Neo-VI Fire/Fire2 with Vehicle Spy3 for many years. I've actually started off with the Neo-VI Blue with VSPY2 back around in 2005-2006, lol. 
 
