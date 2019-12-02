@@ -9,6 +9,6 @@
 
 
 ### The software
-![CAN-X software screen shot](https://i.imgur.com/BbatLQZm.jpg)
-[Larger view of CAN-X](https://i.imgur.com/BbatLQZ.jpg)
+![CAN-X software screen shot](https://i.imgur.com/BbatLQZ.jpg)
+
 
