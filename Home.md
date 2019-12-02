@@ -1,10 +1,14 @@
 Welcome to the CAN-X wiki!
 
+### About Me
+I'm not a professional Windows programmer but can figure things out. I am actually a bare metal Firmware programmer. I've coded on Microchip PIC 12/16/18,24 and dsPIC33 for 13 years. Then for the last several years I have been programming on ST Arm Cortex-M3/M4 and a little bit on the Freescale Arm Cortex-M?.
+
 ### Description
 CAN-X is CAN bus analyzer software that works with ST's [STM32F4-Discovery](https://www.st.com/en/evaluation-tools/stm32f4discovery.html) kit and Mikro Electronica's [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield). Click on Images in the Pages on the right side of this website.
 
 ### Software
 CAN-X is still in the development stage. There is more work needed on the software side. 
+
 * Currently you can receive CAN bus messages.
 * You can change the baud rate by selecting the drop down menu. The BTR box will be filled with the appropriate CAN_BTR value.
 * You can Save the received messages as a CSV file which you can open in Excel. You can clear the received messages window.
@@ -29,6 +33,10 @@ CAN-X is still in the development stage. There is more work needed on the softwa
 
 ### Firmware
 The Firmware for the STM32F407 is mostly done. I will add the source code soon.
+
+### Testing
+I have been using SocketCAN on my Linux Laptop using a CAN interface that uses the native can0 network.
+I'm currently using a Python script to send and receive messages at different baud rates. 
 
 
 
