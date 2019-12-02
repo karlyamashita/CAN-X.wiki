@@ -5,7 +5,7 @@ I'm not a professional Windows programmer but can figure things out. I can desig
 
 I am actually a bare metal Firmware programmer. I've coded on Microchip PIC 12/16/18,24 and dsPIC33 for 13 years. Then for the last several years I have been programming on ST Arm Cortex-M3/M4 and a little bit on the Freescale Arm Cortex-M?. I'm the guy who has made On-Star interfaces, Steering Wheel Control interfaces, amplifier replacement interfaces or anything to do with CAN bus. I love reverse engineering CAN bus data. I've been using IntrepidCS Neo-VI Fire/Fire2 with Vehicle Spy3 for many years. I've actually started off with the Neo-VI Blue with VSPY2 back around in 2005-2006, lol. 
 
-And I'm also and Electrical Engineer that designs hardware using Altium Designer to layout schematics and laying out PCB. So even though my job titles show Electrical Engineer, I do spend just as much time writing firmware as i do making hardware. I have reverse engineer CAN bus data, write code, debug, write more code... I'm a jack of all trades :) 
+And I'm also and Electrical Engineer that designs hardware using Altium Designer to layout schematics and laying out PCB. So even though my job titles show Electrical Engineer, I do spend just as much time writing firmware as i do making hardware. I have to reverse engineer CAN bus data, write code, debug, write more code... I'm a jack of all trades :) 
 
 
 ### Description
