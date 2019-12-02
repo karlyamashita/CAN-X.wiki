@@ -1,13 +1,7 @@
 Welcome to the CAN-X wiki!
 
 ### About Me
-I'm not a professional Windows programmer but can figure things out. I can design basic testing software to interface products under test, or test jigs. So if you're asking yourself why am i doing it this certain way, well i don't have tons of experience and haven't been around C# programmers to learn the trick of the trades.
-
-I am actually a bare metal Firmware programmer. I've coded on Microchip PIC 12/16/18,24 and dsPIC33 for 13 years. Then for the last several years I have been programming on ST Arm Cortex-M3/M4 and a little bit on the Freescale Arm Cortex-M?. I'm the guy who has made On-Star interfaces, Steering Wheel Control interfaces, amplifier replacement interfaces or anything to do with CAN bus. I love reverse engineering CAN bus data. I've been using IntrepidCS Neo-VI Fire/Fire2 with Vehicle Spy3 for many years. I've actually started off with the Neo-VI Blue with VSPY2 back around in 2005-2006, lol. 
-
-And I'm also and Electrical Engineer that designs hardware using Altium Designer to layout schematics and laying out PCB. So even though my job titles show Electrical Engineer, I do spend just as much time writing firmware as i do making hardware. I have to reverse engineer CAN bus data, write code, debug, write more code... 
-
-I'm starting to learn robotics and computer vision. I'm a jack of all trades :) 
+This CAN-X is a hobby of mine that i decided to start. Why? Because I've been using IntrepidCS Neo-VI Fire/Fire2 for many years, 15 years to be exact but recently due to job changes, I have not been in possession of a CAN bus analyzer. So i decided to use hardware that i have lying around and wrote some firmware to turn a development kit into a CAN bus analyzer. I'm still in the process of finishing the software for Windows. Maybe more tweaks to the firmware for added features?
 
 
 ### Description
