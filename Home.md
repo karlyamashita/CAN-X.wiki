@@ -10,7 +10,7 @@ CAN-X is a USB to CAN bus analyzer software that works using a couple hardware d
 * Mikro Elektronika [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield).
 * The firmware can be found here https://github.com/karlyamashita/USB_to_CAN
 
-CAN-X is still in the development stage. There is more work needed on the software side. 
+CAN-X is still in the development stage. It is written in WPF in VS 2017. There is more work needed on the software side. 
 
 ### What is working
 * Currently you can receive CAN bus messages.
