@@ -33,9 +33,7 @@ CAN-X is still in the development stage. There is more work needed on the softwa
 
 
 ### Firmware
-The Firmware for the STM32F407 is mostly done. I'm still working on the uart interface for debugging purposes. It'll show CAN messages received as well. The STM32F407 uses Custom HID for the USB which runs at Full Speed. There is no need to install drivers. The STM is running at 42 mHz for ABP1 peripheral. I used a CAN bus baud rate calculator from http://www.bittiming.can-wiki.info/
-I used Seg1=11 and Seg2=2 throughout all the baud rates. I only change the prescaler for the different baud rates.  
-I will upload the source code soon after i get the uart debugging finished.
+The firmware for the hardware can be found here https://github.com/karlyamashita/USB_to_CAN
 
 ### Testing
 I currently don't have access to the Fire2/VSPY3 so I have been using SocketCAN on my Linux Laptop using a CAN interface that uses the native can0 network.
