@@ -10,30 +10,27 @@ CAN-X is a USB to CAN bus analyzer software that works using a couple hardware d
 * Mikro Elektronika [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield).
 * The firmware can be found here https://github.com/karlyamashita/USB_to_CAN
 
-
-### Software
 CAN-X is still in the development stage. There is more work needed on the software side. 
 
+### What is working
 * Currently you can receive CAN bus messages.
 * You can change the baud rate by selecting the drop down menu. The BTR box will be filled with the appropriate CAN_BTR value.
 * You can Save the received messages as a CSV file which you can open in Excel for viewing. 
 
 ### What is being worked on next
 * Message Editor for Received messages. You'll be able to right click on a message in the Received window and save to the Received messages. Then you'll be able to assign a name to the CAN ID.
-* Message Editor for the Transmit messages. You'll be able to add Tx messages and then from the transmit window you can click a button to transmit messages.  
-
-### What is pending
+* Message Editor for Transmit messages. You'll be able to add Tx messages and then from the transmit window you can click a button to transmit messages.  
 * Filter and masks
-* You cannot transmit messages from the Transmit window below the Receive window. Those are just some dummy values for testing.
-* The Message Editor is obviously not even started
+* The Message Editor for Rx and Tx messages
 * Listen only and Time Stamp is not done
-* Save/Open the project
-* Menu items are not done
+* Menu items
 * Buttons 1,3,4 do send messages from the Transmit list but for testing purposes. They will be removed later. 
 * Transmit messages at a periodic rate.
 * Load saved messages to transmit.
 * Enable/Disable scrolling of messages. If not scrolling then show count and highlight data that is changing.
 
+Note:
+* You cannot transmit messages from the Transmit window below the Receive window. Those are just some dummy values for testing
 
 
 ### Firmware
