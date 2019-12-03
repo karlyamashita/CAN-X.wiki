@@ -7,7 +7,7 @@ This CAN-X is a hobby of mine that i decided to start. Why? Because I've been us
 ### Description
 CAN-X is a USB to CAN bus analyzer software that works using a couple hardware devices.
 * ST [STM32F4-Discovery](https://www.st.com/en/evaluation-tools/stm32f4discovery.html) kit
-* Mikro Electronica's [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield).
+* Mikro ElectroniKa [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield).
 * The firmware can be found here https://github.com/karlyamashita/USB_to_CAN
 
 
