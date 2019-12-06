@@ -34,6 +34,7 @@ Note:
 
 ### USB driver
 This project uses this USB driver https://github.com/karlyamashita/HidUsb
+It's a separate project but CAN-X links to this USB project.
 
 ### Firmware
 The firmware for the hardware can be found here https://github.com/karlyamashita/USB_to_CAN
