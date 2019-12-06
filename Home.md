@@ -32,6 +32,8 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. There 
 Note:
 * You cannot transmit messages from the Transmit window below the Receive window. Those are just some dummy values for testing
 
+### USB driver
+This project uses this USB driver https://github.com/karlyamashita/HidUsb
 
 ### Firmware
 The firmware for the hardware can be found here https://github.com/karlyamashita/USB_to_CAN
