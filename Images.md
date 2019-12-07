@@ -8,3 +8,6 @@
 
 ![Latest screen shot](https://i.imgur.com/T20d7se.jpg)
 [Larger View](https://i.imgur.com/T20d7se.jpg)
+
+![Message Editor Rx](https://i.imgur.com/EMkkSO8.jpg)
+[Larger view](https://i.imgur.com/EMkkSO8.jpg)
