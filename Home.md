@@ -14,23 +14,20 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. There 
 
 ### What is working
 * Currently you can receive CAN bus messages.
+* You can add to the Transmit Messages under Message Editor. Then in the Message Monitor you can click the send button. A green round icon will display to indicate where in the messages it was sent. 
+* You can save the Project files Transmit and Receive messages in the Message Editor tab.
+* In the Edit Messages for Receive, you can add a description of an ID. When viewing messages the description will show on screen so you can identify that ID was sent on the CAN bus.
 * You can change the baud rate by selecting the drop down menu. The BTR box will be filled with the appropriate CAN_BTR value.
 * You can Save the received messages as a CSV file which you can open in Excel for viewing. 
 
 ### What is being worked on next
-* Message Editor for Received messages. You'll be able to right click on a message in the Received window and save to the Received messages. Then you'll be able to assign a name to the CAN ID.
-* Message Editor for Transmit messages. You'll be able to add Tx messages and then from the transmit window you can click a button to transmit messages.  
 * Filter and masks
-* The Message Editor for Rx and Tx messages
-* Listen only and Time Stamp is not done
-* Menu items
-* Buttons 1,3,4 do send messages from the Transmit list but for testing purposes. They will be removed later. 
+* Listen only
+* Menu items 
 * Transmit messages at a periodic rate.
 * Load saved messages to transmit.
 * Enable/Disable scrolling of messages. If not scrolling then show count and highlight data that is changing.
 
-Note:
-* You cannot transmit messages from the Transmit window below the Receive window. Those are just some dummy values for testing
 
 ### USB driver
 This project uses this USB driver https://github.com/karlyamashita/HidUsb
@@ -40,7 +37,7 @@ It's a separate project but CAN-X needs to reference this USB project.
 The firmware for the hardware can be found here https://github.com/karlyamashita/USB_to_CAN
 
 ### Testing
-I currently don't have access to the Fire2/VSPY3 so I have been using SocketCAN on my Linux Laptop using a CAN interface that uses the native can0 network.
+I currently don't have access to the Fire2/VSPY3 so I have been using SocketCAN on my Linux Laptop using an inexpensive  CAN interface that uses the native can0 network.
 I'm currently using a Python script to send and receive messages and to make sure the different baud rates work.
 
 
