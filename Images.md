@@ -1,6 +1,7 @@
 
 ### Images
 
+Here you can see the progress of the software images from oldest to newest, top to bottom.
 
 ### The software
 ![CAN-X software screen shot](https://i.imgur.com/BbatLQZ.jpg)
