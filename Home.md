@@ -13,7 +13,7 @@ CAN-X is a USB to CAN bus analyzer software that works using a couple hardware d
 * Mikro Elektronika [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield).
 * The firmware can be found here https://github.com/karlyamashita/USB_to_CAN
 
-CAN-X was meant to be a simple program without all the bells and whistles. It's main purpose was to view data, add description names to the ArbId's. And to transmit a list of messages. I've seen layouts of other programs and i just don't see them being intuitive.  
+CAN-X was meant to be a simple program without all the bells and whistles. It's main purpose was to view data, add description names to the ArbId's. And to transmit a list of messages. I've seen layouts of other programs and i just don't see them being intuitive. This prompted me to design one to be better. Well at least for me. We all have our own preferences, lol.    
 
 CAN-X is still in the development stage. It is written in WPF in VS 2017. If there are bugs, please let me know. This version will be basic. A pro version is my next project.
 
