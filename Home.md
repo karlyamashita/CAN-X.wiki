@@ -3,8 +3,9 @@ Welcome to the CAN-X wiki!
 ### About Me
 This CAN-X is a hobby of mine that i decided to start. Why? Because I've been using IntrepidCS Neo-VI Fire/Fire2 for many years, 15 years to be exact but recently due to job changes, I have not been in possession of a CAN bus analyzer. So I've decided to use hardware that I have lying around and wrote some firmware to turn a development kit into a CAN bus analyzer. I'm still in the process of finishing the software for Windows.
 
-For those who don't know me, i used to work for PAC in Santa Ana, CA. The TR-7 was my very first product I designed for them. I was the one who designed the SWI-X, SWI-RC, OnStar interfaces, etc. I started reverse engineering the CAN bus starting maybe 2005. I worked on the Chrysler LSFTCAN and MS CAN bus before going on to GM's SWCAN. My tool of choice which was expensive but cheaper than Vector Tools is the Neo-VI Red/Fire/Fire2 with Vehicle Spy software.  
+For those who don't know me, i used to work for PAC in Santa Ana, CA. The TR-7 was my very first product I designed for them. I was the one who designed the SWI-X, SWI-RC, OnStar interfaces, etc. I started reverse engineering the CAN bus starting maybe back in 2005. I worked on the Chrysler LSFTCAN and MS CAN bus before going on to GM's SWCAN. My tool of choice which was expensive but cheaper than Vector Tools is the Neo-VI Red/Fire/Fire2 with Vehicle Spy software. 
 
+Vehicle Spy 3 is good, but also too cluttered. There are many features that was not needed. But it is a big improvement over Vehicle Spy 2.  
 
 ### Description
 CAN-X is a USB to CAN bus analyzer software that works using a couple hardware devices.
@@ -12,7 +13,10 @@ CAN-X is a USB to CAN bus analyzer software that works using a couple hardware d
 * Mikro Elektronika [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield).
 * The firmware can be found here https://github.com/karlyamashita/USB_to_CAN
 
-CAN-X is still in the development stage. It is written in WPF in VS 2017. There is more work needed on the software side. 
+CAN-X was meant to be a simple program without all the bells and whistles. It's main purpose was to view data, add description names to the ArbId's. And to transmit a list of messages. I've seen layouts of other programs and i just don't see them being intuitive.  
+
+CAN-X is still in the development stage. It is written in WPF in VS 2017. If there are bugs, please let me know. This version will be basic. A pro version is my next project.
+
 
 ### What is working
 * Currently you can receive CAN bus messages.
