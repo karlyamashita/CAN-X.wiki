@@ -3,6 +3,8 @@ Welcome to the CAN-X wiki!
 ### About Me
 This CAN-X is a hobby of mine that i decided to start. Why? Because I've been using IntrepidCS Neo-VI Fire/Fire2 for many years, 15 years to be exact but recently due to job changes, I have not been in possession of a CAN bus analyzer. So I've decided to use hardware that I have lying around and wrote some firmware to turn a development kit into a CAN bus analyzer. I'm still in the process of finishing the software for Windows.
 
+For those who don't know me, i used to work for PAC in Santa Ana, CA. The TR-7 was my very first product I designed for them. I was the one who designed the SWI-X, SWI-RC, OnStar interfaces, etc. I started reverse engineering the CAN bus starting maybe 2005. I worked on the Chrysler LSFTCAN and MS CAN bus before going on to GM's SWCAN. My tool of choice which was expensive but cheaper than Vector Tools is the Neo-VI Red/Fire/Fire2 with Vehicle Spy software.  
+
 
 ### Description
 CAN-X is a USB to CAN bus analyzer software that works using a couple hardware devices.
