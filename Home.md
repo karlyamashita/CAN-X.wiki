@@ -22,12 +22,7 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. There 
 
 ### What is being worked on next
 * Filter and masks
-* Listen only
-* Menu items 
-* Transmit messages at a periodic rate.
-* Load saved messages to transmit.
-* Enable/Disable scrolling of messages. If not scrolling then show count and highlight data that is changing.
-
+* Listen only mode
 
 ### USB driver
 This project uses this USB driver https://github.com/karlyamashita/HidUsb
