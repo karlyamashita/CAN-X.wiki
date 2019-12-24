@@ -9,8 +9,7 @@ Vehicle Spy 3 is good, but also too cluttered. There are many features that was 
 
 ### Description
 CAN-X is a USB to CAN bus analyzer software that works using a couple hardware devices.
-* ST [STM32F4-Discovery](https://www.st.com/en/evaluation-tools/stm32f4discovery.html) kit with Mikro Elektronika [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield).
-* The firmware can be found here https://github.com/karlyamashita/USB_to_CAN
+* ST [STM32F4-Discovery](https://www.st.com/en/evaluation-tools/stm32f4discovery.html) kit with Mikro Elektronika [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield). The firmware can be found here https://github.com/karlyamashita/USB_to_CAN
 * *** NEW *** I've just added the source code for the [CANable](https://canable.io/) interface from protofusion.org. https://github.com/karlyamashita/CANable_USB_CAN
 * Next hardware I'll be working on is https://github.com/karlyamashita/STM32F407VET6_Learning
 
