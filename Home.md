@@ -24,13 +24,15 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. If the
 * Currently you can receive CAN bus messages.
 * You can add to the Transmit Messages under Message Editor. Then in the Message Monitor you can click the send button. A green round icon will display to indicate where in the messages it was sent. 
 * You can save the Project files Transmit and Receive messages in the Message Editor tab.
-* In the Edit Messages for Receive, you can add a description of an ID. When viewing messages the description will show on screen so you can identify that ID was sent on the CAN bus.
+* In the Edit Messages for Receive, you can add a description of an ID. When viewing messages the description will show on screen so you can identify that ID was sent on the CAN bus. You can also add notes as well.
 * You can change the baud rate by selecting the drop down menu. The BTR box will be filled with the appropriate CAN_BTR value.
 * You can Save the received messages as a CSV file which you can open in Excel for viewing. 
 
 ### What is being worked on next
 * Filter and masks
 * Listen only mode
+* Issues with Line count, Rx and Tx count when switching between Scroll and Non-Scroll mode.
+* It seems that the CANable device sends back the wrong baud rate value. But sending the baud rate when selecting the dropdown seems to work. 
 
 ### USB driver
 This project uses this USB driver https://github.com/karlyamashita/HidUsb
