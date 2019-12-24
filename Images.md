@@ -15,3 +15,6 @@ Here you can see the progress of the software images from oldest to newest, top 
 
 ![Transmit with 2 CAN controllers](https://i.imgur.com/S7zS6vn.jpg)
 [Here i am using a device with a STM32F105RB with 2 CAN controllers. I'm sending data on CAN1 and receiving on CAN2](https://i.imgur.com/S7zS6vn.jpg)
+
+![Larger Text](https://i.imgur.com/XoWkvLx.jpg)
+[Option to increase the size of text for the blind like me, lol.](https://i.imgur.com/XoWkvLx.jpg)
