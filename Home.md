@@ -19,7 +19,7 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. If the
 
 
 ### What is working
-* Currently you can receive CAN bus messages.
+* Currently you can receive CAN bus messages. You can Right Click on a specific message to bring up a menu to save to Transmit or Receive Messages in Message Editor.
 * You can add to the Transmit Messages under Message Editor. Then in the Message Monitor you can click the send button. A green round icon will display to indicate where in the messages it was sent. 
 * You can save the Project files Transmit and Receive messages in the Message Editor tab.
 * In the Edit Messages for Receive, you can add a description of an ID. When viewing messages the description will show on screen so you can identify that ID was sent on the CAN bus. You can also add notes as well.
