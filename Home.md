@@ -32,6 +32,7 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. If the
 * Listen only mode
 * Issues with Line count, Rx and Tx count when switching between Scroll and Non-Scroll mode.
 * It seems that the CANable device sends back the wrong baud rate value. But sending the baud rate when selecting the dropdown seems to work. 
+* AutoTx transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
 
 ### USB driver
 This project uses this USB driver https://github.com/karlyamashita/HidUsb
