@@ -34,7 +34,7 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. If the
 
 ### USB driver
 This project uses this USB driver https://github.com/karlyamashita/HidUsb
-It's a separate project but CAN-X needs to reference this USB project. 
+It's a separate project but CAN-X needs to reference this USB project. Or once your compile it, you can copy the UsbHid.dll to the CAN-X project and reference it instead.
 
 ### Firmware
 The firmware for the hardware can be found here https://github.com/karlyamashita/USB_to_CAN
