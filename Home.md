@@ -1,5 +1,7 @@
 Welcome to the CAN-X wiki!
 
+> Note: Now that CAN-X has been updated to work in CDC mode, some information here maybe outdated.
+
 ### About Me
 This CAN-X is a hobby of mine that i decided to start. Why? Because I've been using IntrepidCS Neo-VI Fire/Fire2 for many years, 15 years to be exact but recently due to job changes, I have not been in possession of a CAN bus analyzer. So I've decided to use hardware that I have lying around and wrote some firmware to turn a development kit into a CAN bus analyzer. I'm still in the process of finishing the software for Windows.
 
@@ -35,9 +37,9 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. If the
 * AutoTx transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
 * During debugging in Visual Studio the Received messages screen is ok, but when running stand alone the data flashes when lot of data is being received.
 
-### USB driver
-This project uses this USB driver https://github.com/karlyamashita/HidUsb
-It's a separate project but CAN-X needs to reference this USB project. Or once your compile it, you can copy the UsbHid.dll to the CAN-X project and reference it instead.
+~~### USB driver~~
+~~This project uses this USB driver https://github.com/karlyamashita/HidUsb
+It's a separate project but CAN-X needs to reference this USB project. Or once your compile it, you can copy the UsbHid.dll to the CAN-X project and reference it instead.~~
 
 ### Firmware
 The firmware for the hardware can be found here https://github.com/karlyamashita/USB_to_CAN
