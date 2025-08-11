@@ -42,6 +42,7 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. If the
 It's a separate project but CAN-X needs to reference this USB project. Or once your compile it, you can copy the UsbHid.dll to the CAN-X project and reference it instead.~~
 
 ### Firmware for STM32F072C8
+updated 8/11/2025
 The firmware for the hardware can be found here https://github.com/karlyamashita/CANable_STM32F072C8
 
 ### Testing
