@@ -41,11 +41,11 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. If the
 ~~This project uses this USB driver https://github.com/karlyamashita/HidUsb
 It's a separate project but CAN-X needs to reference this USB project. Or once your compile it, you can copy the UsbHid.dll to the CAN-X project and reference it instead.~~
 
-### Firmware
-The firmware for the hardware can be found here https://github.com/karlyamashita/USB_to_CAN
+### Firmware for STM32F072C8
+The firmware for the hardware can be found here https://github.com/karlyamashita/CANable_STM32F072C8
 
 ### Testing
-I currently don't have access to the Fire2/VSPY3 so I have been using SocketCAN on my Linux Laptop using an inexpensive  CAN interface that uses the native can0 network.
+I currently don't have access to the Fire2/VSPY3 so I have been using SocketCAN on my Linux Laptop using an inexpensive CAN interface that uses the native can0 network.
 I'm currently using a Python script to send and receive messages and to make sure the different baud rates work.
 
 
