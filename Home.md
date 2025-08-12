@@ -30,7 +30,7 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. If the
 * You can Save the received messages as a CSV file which you can open in Excel for viewing. 
 * I finally got the cells that have data changing, highlight in green for a brief second. That makes it easier to spot what data is changing as shown below.
 
-<img width="875" height="541" alt="Image" src="https://github.com/user-attachments/assets/d1fde4de-e765-4c53-b7fb-ab63c38d5274" />
+<img width="873" height="542" alt="Image" src="https://github.com/user-attachments/assets/6bd4e9fd-981a-4f6f-8b74-95a224298aee" />
 
 ### What is being worked on next
 * Filter and masks
