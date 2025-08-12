@@ -22,11 +22,11 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. If the
 
 
 ### What is working
-* Currently you can receive CAN bus messages. You can Right Click on a specific message to bring up a menu to save to Transmit or Receive Messages in Message Editor.
+* Receiving CAN bus messages seems to be working. You can Right Click on a specific message to bring up a menu to save to Transmit or Receive Messages in Message Editor.
 * You can add to the Transmit Messages under Message Editor. Then in the Message Monitor you can click the send button. A green round icon will display to indicate where in the messages it was sent. 
-* You can save the Project files Transmit and Receive messages in the Message Editor tab.
+* You can save a Project files of the Transmit and Receive messages that you've added in the Message Editor tab.
 * In the Edit Messages for Receive, you can add a description of an ID. When viewing messages the description will show on screen so you can identify that ID was sent on the CAN bus. You can also add notes as well.
-* You can change the baud rate by selecting the drop down menu. The BTR box will be filled with the appropriate CAN_BTR value.
+* You can change the baud rate by selecting the drop down menu. The BTR box will be filled with the appropriate CAN_BTR value. This will be eventually removed and was just merely for me to glance at what value was going to be sent to the CANable V3 device.
 * You can Save the received messages as a CSV file which you can open in Excel for viewing. 
 * I finally got the cells that have data changing, highlight in green for a brief second. That makes it easier to spot what data is changing as shown below.
 
@@ -34,23 +34,30 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. If the
 
 ### What is being worked on next
 * Filter and masks
-* CAN Mode. Listen only mode doesn't seem to be working.
-* Issues with Line count, Rx and Tx count when switching between Scroll and Non-Scroll mode.
+* Issues with `Line` count, Rx and Tx count when switching between `Scroll` and Non-Scroll mode.
 * It seems that the CANable device sends back the wrong baud rate value. But sending the baud rate when selecting the dropdown seems to work. 
-* AutoTx transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
-* During debugging in Visual Studio the Received messages screen is ok, but when running stand alone the data flashes when lot of data is being received.
+* `AutoTx` transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
+* ~~During debugging in Visual Studio the Received messages screen is ok, but when running stand alone the data flashes when lot of data is being received.~~
+<br><br>Added 8/11/2025<br>
+- When you `Scroll` it receives ok, But when you uncheck the `Scroll`, new received message are not shown on the GUI.
+- When you `Clear` the received message, received messages are no longer being printed on the GUI.
+- Saving received messages seems to be out of order in Excel sheet. 
+- Context Menu selection to save Rx/Tx data
+- `AutoTx` is not showing sent messages
+- CAN Mode. Listen only mode doesn't seem to be working.
+- Auto get APB1 clock rate so that I can choose the correct BTR rate to send.
 
 ~~### USB driver~~
 ~~This project uses this USB driver https://github.com/karlyamashita/HidUsb
 It's a separate project but CAN-X needs to reference this USB project. Or once your compile it, you can copy the UsbHid.dll to the CAN-X project and reference it instead.~~
+CAN-X is now using COM Port to connect to the CANable V3 devices.
 
 ### Firmware for STM32F072C8
 updated 8/11/2025<br>
 The firmware for the hardware can be found here https://github.com/karlyamashita/CANable_STM32F072C8
 
 ### Testing
-I currently don't have access to the Fire2/VSPY3 so I have been using SocketCAN on my Linux Laptop using an inexpensive CAN interface that uses the native can0 network.
-I'm currently using a Python script to send and receive messages and to make sure the different baud rates work.
+I originally was using a original CANable with Cangaroo sending receiving to CAN-X. Now I can use two CANable hardware with CANable V3 firmware to send/receive CAN messages. 
 
 
 
