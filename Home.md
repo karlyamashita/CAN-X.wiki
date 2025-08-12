@@ -28,6 +28,9 @@ CAN-X is still in the development stage. It is written in WPF in VS 2017. If the
 * In the Edit Messages for Receive, you can add a description of an ID. When viewing messages the description will show on screen so you can identify that ID was sent on the CAN bus. You can also add notes as well.
 * You can change the baud rate by selecting the drop down menu. The BTR box will be filled with the appropriate CAN_BTR value.
 * You can Save the received messages as a CSV file which you can open in Excel for viewing. 
+* I finally got the cells that have data changing, highlight in green for a brief second. That makes it easier to spot what data is changing as shown below.
+
+<img width="875" height="541" alt="Image" src="https://github.com/user-attachments/assets/d1fde4de-e765-4c53-b7fb-ab63c38d5274" />
 
 ### What is being worked on next
 * Filter and masks
