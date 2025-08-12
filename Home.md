@@ -5,20 +5,22 @@ Welcome to the CAN-X wiki!
 ### About Me
 This CAN-X is a hobby of mine that i decided to start. Why? Because I've been using IntrepidCS Neo-VI Fire/Fire2 for many years, 15 years to be exact but recently due to job changes, I have not been in possession of a CAN bus analyzer. So I've decided to use hardware that I have lying around and wrote some firmware to turn a development kit into a CAN bus analyzer. I'm still in the process of finishing the software for Windows.
 
-For those who don't know me, i used to work for PAC in Santa Ana, CA. The TR-7 was my very first product I designed for them. I was the one who designed the SWI-X, SWI-RC, OnStar interfaces, etc. I started reverse engineering the CAN bus starting maybe back in 2005. I worked on the Chrysler LSFTCAN and MS CAN bus before going on to GM's SWCAN. My tool of choice which was expensive but cheaper than Vector Tools is the Neo-VI Red/Fire/Fire2 with Vehicle Spy software. 
+For those who don't know me, i used to work for PAC in Santa Ana, CA. The TR-7 was my very first product I designed for them. I was the one who designed the SWI-X, SWI-RC, OnStar interfaces, etc. I started reverse engineering the CAN bus starting maybe back in 2005. I worked on the Chrysler LSFTCAN and MS CAN bus before going on to GM's SWCAN. 
 
-Vehicle Spy 3 is good, but also too cluttered. There are many features that was not needed. But it is a big improvement over Vehicle Spy 2.  
+My tool of choice, which was expensive but cheaper than Vector Tools, is the Intrepidcs Neo-VI Red/Fire/Fire2 with Vehicle Spy 3 software. How does spending ~$5500 sound for a hobbyist? 
+
+Vehicle Spy 3 software is great, but also too cluttered. There are many features that was not needed, at least for me. If Intrepidcs was affordable, then I would be using their tools as a hobbyist for sure and this project would not have come about.   
 
 ### Description
-CAN-X is a USB to CAN bus analyzer software that works using a couple hardware devices.
-* ST [STM32F4-Discovery](https://www.st.com/en/evaluation-tools/stm32f4discovery.html) kit with Mikro Elektronika [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield). The firmware can be found here https://github.com/karlyamashita/USB_to_CAN
-* *** NEW *** I've just added the source code for the [CANable](https://canable.io/) interface from protofusion.org. https://github.com/karlyamashita/CANable_USB_CAN
-* Here is hardware that has two CAN controllers https://github.com/karlyamashita/CAN_USB_Dual_CAN
-* Next hardware I'll be working on is https://github.com/karlyamashita/STM32F407VET6_Learning
+CAN-X is a USB to CAN bus analyzer software that works using several hardware devices from different companies.
+* ~~ST [STM32F4-Discovery](https://www.st.com/en/evaluation-tools/stm32f4discovery.html) kit with Mikro Elektronika [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield). The firmware can be found here https://github.com/karlyamashita/USB_to_CAN~~
+* ~~*** NEW *** I've just added the source code for the [CANable](https://canable.io/) interface from protofusion.org. https://github.com/karlyamashita/CANable_USB_CAN~~
+* ~~Here is hardware that has two CAN controllers https://github.com/karlyamashita/CAN_USB_Dual_CAN~~
+* ~~Next hardware I'll be working on is https://github.com/karlyamashita/STM32F407VET6_Learning~~
 
 CAN-X was meant to be a simple program without all the bells and whistles. It's main purpose was to view data, add description names to the ArbId's. And to transmit a list of messages. I've seen layouts of other programs and i just don't see them being intuitive. This prompted me to design one to be better. Well at least for me. We all have our own preferences, lol.    
 
-CAN-X is still in the development stage. It is written in WPF in VS 2017. If there are bugs, please let me know. This version will be basic. A pro version is my next project.
+CAN-X is still in the development stage. It is written in WPF in VS ~~2017~~ 2019. If there are bugs, please let me know. This version will be basic one. 
 
 
 ### What is working
