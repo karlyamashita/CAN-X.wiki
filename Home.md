@@ -9,7 +9,7 @@ For those who don't know me, i used to work for PAC in Santa Ana, CA. The TR-7 w
 
 My tool of choice, which was expensive but cheaper than Vector Tools, is the Intrepidcs Neo-VI Red/Fire/Fire2 with Vehicle Spy 3 software. How does spending ~$5500 sound for a hobbyist? 
 
-Vehicle Spy 3 software is great, but also too cluttered. There are many features that was not needed, at least for me. If Intrepidcs was affordable, then I would be using their tools as a hobbyist for sure and this project would not have come about.   
+Vehicle Spy 3 software is great software. One  of the things I like about it was that it would briefly highlight the data byte that changes. This makes it easier to spot what CAN ID that maybe some modul. Like for instance a DoorLock module, you want to see the open/close bit highlight. That's what I've have working in this CAN-X software. But also there are many features that was not needed, at least for me. If Intrepidcs was affordable, then I would be using their tools as a hobbyist for sure and this project would not have come about, lol.   
 
 ### Description
 CAN-X is a USB to CAN bus analyzer software that works using several hardware devices from different companies.
