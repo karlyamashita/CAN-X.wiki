@@ -48,7 +48,7 @@ CAN-X is still in the development stage. It is written in WPF in VS ~~2017~~ 201
 - Context Menu selection to save Rx/Tx data
 - `AutoTx` is not showing sent messages
 - ~~CAN Mode. Listen only mode doesn't seem to be working.~~
-- Auto get APB1 clock rate so that I can choose the correct BTR rate to send.
+- ~~Auto get APB1 clock rate so that I can choose the correct BTR rate to send.~~
 
 ~~### USB driver~~
 ~~This project uses this USB driver https://github.com/karlyamashita/HidUsb
