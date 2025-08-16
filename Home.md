@@ -47,7 +47,7 @@ CAN-X is still in the development stage. It is written in WPF in VS ~~2017~~ 201
 - Saving received messages seems to be out of order in Excel sheet. 
 - Context Menu selection to save Rx/Tx data
 - `AutoTx` is not showing sent messages
-- CAN Mode. Listen only mode doesn't seem to be working.
+- ~~CAN Mode. Listen only mode doesn't seem to be working.~~
 - Auto get APB1 clock rate so that I can choose the correct BTR rate to send.
 
 ~~### USB driver~~
