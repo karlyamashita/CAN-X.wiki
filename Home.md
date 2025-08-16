@@ -31,6 +31,7 @@ CAN-X is still in the development stage. It is written in WPF in VS ~~2017~~ 201
 * You can change the baud rate by selecting the drop down menu. The BTR box will be filled with the appropriate CAN_BTR value. This will be eventually removed and was just merely for me to glance at what value was going to be sent to the CANable V3 device.
 * You can Save the received messages as a CSV file which you can open in Excel for viewing. 
 * I finally got the cells that have data changing, highlight in green for a brief second. That makes it easier to spot what data is changing as shown below.
+ * When connecting to device, queries for version, hardware and apb1 frequency. When device replies, info is shown in status bar.
 
 <img width="873" height="542" alt="Image" src="https://github.com/user-attachments/assets/6bd4e9fd-981a-4f6f-8b74-95a224298aee" />
 
