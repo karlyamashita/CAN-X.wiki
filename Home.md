@@ -33,7 +33,7 @@ CAN-X is still in the development stage. It is written in WPF in VS ~~2017~~ 201
 * I finally got the cells that have data changing, highlight in green for a brief second. That makes it easier to spot what data is changing as shown below.
  * When connecting to device, queries for version, hardware and apb1 frequency. When device replies, info is shown in status bar.
 
-<img width="1259" height="785" alt="Image" src="https://github.com/user-attachments/assets/afd29cf9-de79-42e6-9967-d92ae0aef776" />
+<img width="1259" height="*" alt="Image" src="https://github.com/user-attachments/assets/afd29cf9-de79-42e6-9967-d92ae0aef776" />
 
 ### What is being worked on next
 * Filter and masks
