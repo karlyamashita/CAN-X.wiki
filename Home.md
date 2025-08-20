@@ -56,7 +56,7 @@ It's a separate project but CAN-X needs to reference this USB project. Or once y
 CAN-X is now using COM Port to connect to the CANable V3 devices.
 
 ### Firmware for STM32F072C8
-updated 8/11/2025<br>
+updated 8/18/2025<br>
 The firmware for the hardware can be found here https://github.com/karlyamashita/CANable_STM32F072C8
 
 ### Testing
