@@ -1,9 +1,8 @@
 Welcome to the CAN-X wiki!
 
-> Note: Now that CAN-X has been updated to work in CDC mode, some information here maybe outdated. I have not gone through this whole section to make adjustments.
 
 ### About Me
-This CAN-X is a hobby of mine that i decided to start. Why? Because I've been using IntrepidCS Neo-VI Fire/Fire2 for many years, 15 years to be exact but recently due to job changes, I have not been in possession of a CAN bus analyzer. So I've decided to use hardware that I have lying around and wrote some firmware to turn a development kit into a CAN bus analyzer. I'm still in the process of finishing the software for Windows.
+Hello, I'm Karl from SoCal. This CAN-X is a hobby of mine that i decided to start. Why? Because I've been using IntrepidCS Neo-VI Fire/Fire2 for many years, 15 years to be exact but recently due to job changes, I have not been in possession of a CAN bus analyzer. So I've decided to use hardware that I have lying around and wrote some firmware to turn a development kit into a CAN bus analyzer. I'm still in the process of finishing the software for Windows.
 
 For those who don't know me, i used to work for PAC in Santa Ana, CA. The TR-7 was my very first product I designed for them. I was the one who designed the SWI-X, SWI-RC, OnStar interfaces, etc. I started reverse engineering the CAN bus starting maybe back in 2005. I worked on the Chrysler LSFTCAN and MS CAN bus before going on to GM's SWCAN. 
 
@@ -13,10 +12,7 @@ Vehicle Spy 3 software is great software. One  of the things I like about it was
 
 ### Description
 CAN-X is a USB to CAN bus analyzer software that works using several hardware devices from different companies.
-* ~~ST [STM32F4-Discovery](https://www.st.com/en/evaluation-tools/stm32f4discovery.html) kit with Mikro Elektronika [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield). The firmware can be found here https://github.com/karlyamashita/USB_to_CAN~~
-* ~~*** NEW *** I've just added the source code for the [CANable](https://canable.io/) interface from protofusion.org. https://github.com/karlyamashita/CANable_USB_CAN~~
-* ~~Here is hardware that has two CAN controllers https://github.com/karlyamashita/CAN_USB_Dual_CAN~~
-* ~~Next hardware I'll be working on is https://github.com/karlyamashita/STM32F407VET6_Learning~~
+[Supported CAN devices](https://github.com/karlyamashita/CANable_STM32F072C8)
 
 CAN-X was meant to be a simple program without all the bells and whistles. It's main purpose was to view data, add description names to the ArbId's. And to transmit a list of messages. I've seen layouts of other programs and i just don't see them being intuitive. This prompted me to design one to be better. Well at least for me. We all have our own preferences, lol.    
 
