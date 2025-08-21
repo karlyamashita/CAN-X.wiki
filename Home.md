@@ -1,5 +1,7 @@
 Welcome to the CAN-X wiki!
 
+### Release
+The first pre release can be downloaded from here [pre release](https://github.com/karlyamashita/CAN-X/releases)
 
 ### About Me
 Hello, I'm Karl from SoCal. This CAN-X is a hobby of mine that i decided to start. Why? Because I've been using IntrepidCS Neo-VI Fire/Fire2 for many years, 15 years to be exact but recently due to job changes, I have not been in possession of a CAN bus analyzer. So I've decided to use hardware that I have lying around and wrote some firmware to turn a development kit into a CAN bus analyzer. I'm still in the process of finishing the software for Windows.
