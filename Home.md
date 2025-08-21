@@ -60,7 +60,8 @@ The firmware for the hardware can be found here https://github.com/karlyamashita
 ### Testing
 I originally was using a original CANable with Cangaroo sending receiving to CAN-X. Now I can use two CANable hardware with CANable V3 firmware to send/receive CAN messages. 
 
-
+### `CAN-X_Setup` project
+This project was for the earlier version of CAN-X where a USB driver library needed to be included. So the setup would install CAN-X with the driver. Since CAN-X has been changed to using CDC, this driver is no longer needed so this project is not needed for now. You can just place the CAN-X.exe file anywhere on your computer and run it.
 
 
 
