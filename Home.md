@@ -36,17 +36,17 @@ CAN-X is still in the development stage. It is written in WPF in VS ~~2017~~ 201
 <img width="1259" height="*" alt="Image" src="https://github.com/user-attachments/assets/afd29cf9-de79-42e6-9967-d92ae0aef776" />
 
 ### What is being worked on next
-* Filter and masks
+* ~~Filter and masks~~ This will be done in a Pro version of CAN-X
 * Issues with `Line` count, Rx and Tx count when switching between `Scroll` and Non-Scroll mode.
-* It seems that the CANable device sends back the wrong baud rate value. But sending the baud rate when selecting the dropdown seems to work. 
+* ~~It seems that the CANable device sends back the wrong baud rate value. But sending the baud rate when selecting the dropdown seems to work.~~ 
 * `AutoTx` transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
 * ~~During debugging in Visual Studio the Received messages screen is ok, but when running stand alone the data flashes when lot of data is being received.~~
 <br><br>Added 8/11/2025<br>
-- When you `Scroll` it receives ok, But when you uncheck the `Scroll`, new received message are not shown on the GUI.
-- When you `Clear` the received message, received messages are no longer being printed on the GUI.
-- Saving received messages seems to be out of order in Excel sheet. 
-- Context Menu selection to save Rx/Tx data
-- `AutoTx` is not showing sent messages
+- ~~When you `Scroll` it receives ok, But when you uncheck the `Scroll`, new received message are not shown on the GUI.~~
+- ~~When you `Clear` the received message, received messages are no longer being printed on the GUI.~~
+- ~~Saving received messages seems to be out of order in Excel sheet.~~ 
+- ~~Context Menu selection to save Rx/Tx data~~
+- ~~`AutoTx` is not showing sent messages~~
 - ~~CAN Mode. Listen only mode doesn't seem to be working.~~
 - ~~Auto get APB1 clock rate so that I can choose the correct BTR rate to send.~~
 
