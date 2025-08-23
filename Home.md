@@ -34,12 +34,7 @@ CAN-X is still in the development stage. It is written in WPF in VS ~~2017~~ 201
 <img width="1259" height="*" alt="Image" src="https://github.com/user-attachments/assets/afd29cf9-de79-42e6-9967-d92ae0aef776" />
 
 ### What is being worked on next
-* ~~Filter and masks~~ This will be done in a Pro version of CAN-X
-* Issues with `Line` count, Rx and Tx count when switching between `Scroll` and Non-Scroll mode.
-* ~~It seems that the CANable device sends back the wrong baud rate value. But sending the baud rate when selecting the dropdown seems to work.~~ 
 * `AutoTx` transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
-* ~~During debugging in Visual Studio the Received messages screen is ok, but when running stand alone the data flashes when lot of data is being received.~~
-<br><br>Added 8/22/2025<br>
 * In Message Editor, when adding a new tx message, it doesn't get added to the Tx window in Message Monitor. For now you can save the project and open it back up to populate the Tx window.
 
 ### Firmware for STM32F072C8
