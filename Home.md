@@ -4,7 +4,7 @@ CAN-X is for use with the CANable_STM32F072C8 bus adapters. In the future there 
 
 >Note: CAN-X is updated to use USB in CDC (COM Port) mode. Custom HID is not used anymore as the USBHID driver was very limiting and would cause some errors during connection of the CANable to the PC.
 
-> Be sure you are working with the `CAN-X_CDC` branch and not the master.
+> Be sure you clone the `CAN-X_CDC` branch and not the master branch.
 
 ### Release
 The first pre release executable can be downloaded from here [pre release](https://github.com/karlyamashita/CAN-X/releases)
