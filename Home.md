@@ -16,7 +16,7 @@ For those who don't know me, i used to work for PAC in Santa Ana, CA. The TR-7 w
 
 My tool of choice, which was expensive but cheaper than Vector Tools, is the Intrepidcs Neo-VI Red/Fire/Fire2 with Vehicle Spy 3 software. How does spending ~$5500 sound for a hobbyist? 
 
-Vehicle Spy 3 software is great software. One  of the things I like about it was that it would briefly highlight the data byte that changes. This makes it easier to spot what CAN ID that maybe some modul. Like for instance a DoorLock module, you want to see the open/close bit highlight. That's what I've have working in this CAN-X software. But also there are many features that was not needed, at least for me. If Intrepidcs was affordable, then I would be using their tools as a hobbyist for sure and this project would not have come about, lol.   
+Vehicle Spy 3 software is great software. One  of the things I like about it was that it would briefly highlight the data byte that changes. This makes it easier to spot what CAN ID that maybe some CAN module you're looking for. Like for instance a DoorLock module, you want to see the open/close bit/byte highlight briefly. That's what I've have working in this CAN-X software. But also there are many features that was not needed, at least for me. If Intrepidcs was affordable, then I would be using their tools as a hobbyist for sure and this project would not have come about, lol.   
 
 ### Description
 CAN-X is a USB to CAN bus analyzer software that works using several hardware devices from different companies.
@@ -26,7 +26,9 @@ CAN-X was meant to be a simple and minimal program without all the bells and whi
 
 CAN-X is still in the development stage. It is written in WPF in VS ~~2017~~ 2019. If there are bugs, please let me know. This version will be basic one. 
 
-In the future I will be working on a CAN-X Pro software with the bells and whistles.
+In the future I will be working on a `CAN-X Pro` version of software with the bells and whistles. But no where near what Vehicle Spy 3 can do.
+
+>Note: I'm not a software Engineer. My main profession is writing firmware for Microcontrollers. So yes, CAN-X could be written better but I don't have the skills in this area. 
 
 ### What is working
 * Receiving CAN bus messages seems to be working. You can Right Click on a specific message to bring up a menu to save to Transmit or Receive Messages in Message Editor.
