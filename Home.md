@@ -34,8 +34,8 @@ In the future I will be working on a `CAN-X Pro` version of software with the be
 * Receiving CAN bus messages seems to be working. You can Right Click on a specific message to bring up a menu to save to Transmit or Receive Messages in Message Editor.
 * You can add to the Transmit Messages under Message Editor. Then in the Message Monitor you can click the send button. A green round icon will display to indicate where in the messages it was sent. 
 * You can save a Project files of the Transmit and Receive messages that you've added in the Message Editor tab.
-* In the Edit Messages for Receive, you can add a description of an ID. When viewing messages the description will show on screen so you can identify that ID was sent on the CAN bus. You can also add notes as well.
-* You can change the baud rate by selecting the drop down menu. The BTR box will be filled with the appropriate CAN_BTR value. This will be eventually removed and was just merely for me to glance at what value was going to be sent to the CANable V3 device.
+* In the Edit Messages for Receive, you can add a description of an ID. When viewing messages, the description will show on screen so you can identify that ID was sent on the CAN bus. You can also add notes as well.
+* You can change the baud rate by selecting the drop down menu. The BTR box will be filled with the appropriate CAN_BTR value. This will be eventually removed and was just merely for me to glance at what value was going to be sent to the CANable V3 FW device.
 * You can Save the received messages as a CSV file which you can open in Excel for viewing. 
 * I finally got the cells that have data changing, highlight in green for a brief second. That makes it easier to spot what data is changing as shown below.
  * When connecting to device, queries for version, hardware and apb1 frequency. When device replies, info is shown in status bar.
@@ -45,7 +45,7 @@ In the future I will be working on a `CAN-X Pro` version of software with the be
 ### What is being worked on next
 * `AutoTx` transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
 * In Message Editor, when adding a new tx message, it doesn't get added to the Tx window in Message Monitor. For now you can save the project and open it back up to populate the Tx window.
-* When buffer runs out, it is supposed to delete the previous 1st row. However it seems to delete all messages.
+* When buffer runs out, it is supposed to delete the 1st row (bump it out). However it seems to delete all messages.
 
 ### Firmware for STM32F072C8
 updated 8/18/2025<br>
@@ -55,7 +55,7 @@ The firmware for the hardware can be found here https://github.com/karlyamashita
 I originally was using a original CANable with Cangaroo sending receiving to CAN-X. Now I can use two CANable hardware with CANable V3 firmware to send/receive CAN messages. 
 
 ### `CAN-X_Setup` project
-This project was for the earlier version of CAN-X where a USB driver library needed to be included. So the setup would install CAN-X with the driver. Since CAN-X has been changed to using CDC, this driver is no longer needed so this project is not needed for now. You can just place the CAN-X.exe file anywhere on your computer and run it.
+This project, which is part of the Visual Studio solution, was for the earlier version of CAN-X where a USB driver library needed to be included. So the setup would install CAN-X with the driver. Since CAN-X has been changed to using CDC, this driver is no longer needed so this project is not needed, for now. I'm just leaving it just in case I need it later. You can just place the CAN-X.exe file anywhere on your computer and run it.
 
 
 
