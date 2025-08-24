@@ -5,7 +5,7 @@ CAN-X CDC is for use with the CANable_STM32F072C8 and CANable_STM32G431C8 CAN bu
 >CAN-X CDC is updated to use USB in CDC (COM Port) mode. Custom HID is not used anymore as the USBHID driver was very limiting and would cause some errors during connection of the CANable to the PC.
 
 ### Release
-The first pre release can be downloaded from here [pre release](https://github.com/karlyamashita/CAN-X/releases)
+The first pre release executable can be downloaded from here [pre release](https://github.com/karlyamashita/CAN-X/releases)
 
 ### About Me
 Hello, I'm Karl from SoCal. This CAN-X is a hobby of mine that i decided to start. Why? Because I've been using IntrepidCS Neo-VI Fire/Fire2 for many years, 15 years to be exact but recently due to job changes, I have not been in possession of a CAN bus analyzer. So I've decided to use hardware that I have lying around and wrote some firmware to turn a development kit into a CAN bus analyzer. I'm still in the process of finishing the software for Windows.
@@ -20,10 +20,11 @@ Vehicle Spy 3 software is great software. One  of the things I like about it was
 CAN-X is a USB to CAN bus analyzer software that works using several hardware devices from different companies.
 [Supported CAN devices](https://github.com/karlyamashita/CANable_STM32F072C8)
 
-CAN-X was meant to be a simple program without all the bells and whistles. It's main purpose was to view data, add description names to the ArbId's. And to transmit a list of messages. I've seen layouts of other programs and i just don't see them being intuitive. This prompted me to design one to be better. Well at least for me. We all have our own preferences, lol.    
+CAN-X was meant to be a simple and minimal program without all the bells and whistles. It's main purpose was to view data, add description names to the ArbId's. And to transmit a list of messages. I've seen layouts of other programs and I just don't see them being intuitive especially for transmit window. This prompted me to design a software to be better. Well at least for me. We all have our own preferences, lol.    
 
 CAN-X is still in the development stage. It is written in WPF in VS ~~2017~~ 2019. If there are bugs, please let me know. This version will be basic one. 
 
+In the future I will be working on a CAN-X Pro software with the bells and whistles.
 
 ### What is working
 * Receiving CAN bus messages seems to be working. You can Right Click on a specific message to bring up a menu to save to Transmit or Receive Messages in Message Editor.
