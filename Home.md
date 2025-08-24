@@ -40,6 +40,7 @@ CAN-X is still in the development stage. It is written in WPF in VS ~~2017~~ 201
 ### What is being worked on next
 * `AutoTx` transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
 * In Message Editor, when adding a new tx message, it doesn't get added to the Tx window in Message Monitor. For now you can save the project and open it back up to populate the Tx window.
+* When buffer runs out, it is supposed to delete the previous 1st row. However it seems to delete all messages.
 
 ### Firmware for STM32F072C8
 updated 8/18/2025<br>
