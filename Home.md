@@ -28,7 +28,7 @@ CAN-X is still in the development stage. It is written in WPF in VS ~~2017~~ 201
 
 In the future I will be working on a `CAN-X Pro` version of software with the bells and whistles. But no where near what Vehicle Spy 3 can do.
 
->Note: I'm not a software Engineer. My main profession is writing firmware for Microcontrollers. So yes, CAN-X could be written better but I don't have the skills in this area. 
+>Note: I'm not a software Engineer. My main profession is writing firmware for Microcontrollers like Microchip/Atmel, TI, ST, etc. So yes, CAN-X could be written better, but I don't have the skills in this area. 
 
 ### What is working
 * Receiving CAN bus messages seems to be working. You can Right Click on a specific message to bring up a menu to save to Transmit or Receive Messages in Message Editor.
