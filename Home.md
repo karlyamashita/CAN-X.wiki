@@ -46,6 +46,7 @@ In the future I will be working on a `CAN-X Pro` version of software with the be
 * `AutoTx` transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
 * In Message Editor, when adding a new tx message, it doesn't get added to the Tx window in Message Monitor. For now you can save the project and open it back up to populate the Tx window.
 * When buffer runs out, it is supposed to delete the 1st row (bump it out). However it seems to delete all messages.
+* Grid Splitter (blue line) seems to stop working so can no longer grab and resize between the Receive and Transmit window.
 
 ### Firmware for STM32F072C8
 updated 8/18/2025<br>
