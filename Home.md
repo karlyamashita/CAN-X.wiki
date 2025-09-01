@@ -70,10 +70,13 @@ Though using a single CAN bus analyzer with was doable to design these types of 
 In some scenarios, I did have a custom gateway device that only passed CAN messages back and forth. I use Vehicle Spy3 to capture both sides of the CAN messages and with the timestamp, would know which side was sending the actual CAN message. It helped a lot. 
 
 So the CAN Jammer was in the back of my mind for many years. So now that there are dual CAN bus devices out there, I'm looking to create the CAN Jammer. The FW and Software will be designed to allow the device to go in between a CAN node of interest and the rest of the other Nodes, which will act as a gateway. It will still pass messages through as though it wasn't in the picture. However,
-* You can see which side the CAN ID's is coming from instantly. 
-   * This makes it easier to see if the Node in interest is sending the CAN message or it is receiving the CAN message. 
 * You can block certain CAN ID's from passing through on either side.
+   * This will make it even faster in knowing which side is sending the CAN message without seeing the timestamp.
+   * You can block a VIN number, or replace the VIN number.
 * You can modify bits/bytes of certain CAN ID's as they are passing through the CAN Jammer.
+  * Maybe you want to simulate the car is in reverse while driving to open the reverse camera port to test your video interface.
+  * Maybe a 3rd party interface needs to see the parking brake CAN message in order for it to work in a certain mode. Now you can override the CAN message.
+
 
 Right now I'm trying to work with a few companies to get my hands on a dual CAN bus device to test with. I've contact some, but they use NXP, GD105RB or some other kind of microcontroller. One company has a STM32G474xx and I'm trying to get around the export/tariffs issue which doesn't allow them to ship to USA.   
 
