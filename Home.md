@@ -22,7 +22,9 @@ Vehicle Spy 3 software is great software. One  of the things I like about it was
 CAN-X is a USB to CAN bus analyzer software that works using several hardware devices from different companies.
 [Supported CAN devices](https://github.com/karlyamashita/CANable_STM32F072C8)
 
-CAN-X was meant to be a simple and minimal program without all the bells and whistles. It's main purpose was to view data, add description names to the ArbId's. And to transmit a list of messages. I've seen layouts of other programs and I just don't see them being intuitive especially for transmit window. This prompted me to design a software to be better. Well at least for me. We all have our own preferences, lol.    
+CAN-X was meant to be a simple and minimal program without all the bells and whistles. It's main purpose was to view data, add description names to the ArbId's and view ASCII data.
+
+I needed something better and intuitive when transmitting a list of CAN messages. I've used Cangaroo and other CAN analyzer software and I just don't see them being intuitive for transmit CAN messages. This prompted me to design a software to be better. Well at least for me. We all have our own preferences, lol.    
 
 CAN-X is still in the development stage. It is written in WPF in VS ~~2017~~ 2019. If there are bugs, please let me know. This version will be basic one. 
 
@@ -44,9 +46,7 @@ In the future I will be working on a `CAN-X Pro` version of software with the be
 
 ### What is being worked on next
 * `AutoTx` transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
-* In Message Editor, when adding a new tx message, it doesn't get added to the Tx window in Message Monitor. For now you can save the project and open it back up to populate the Tx window.
 * When buffer runs out, it is supposed to delete the 1st row (bump it out). However it seems to delete all messages.
-* Grid Splitter (blue line) seems to stop working so can no longer grab and resize between the Receive and Transmit window.
 
 ### Firmware for STM32F072C8
 updated 8/18/2025<br>
@@ -58,6 +58,19 @@ I originally was using a original CANable with Cangaroo sending receiving to CAN
 ### `CAN-X_Setup` project
 This project, which is part of the Visual Studio solution, was for the earlier version of CAN-X where a USB driver library needed to be included. So the setup would install CAN-X with the driver. Since CAN-X has been changed to using CDC, this driver is no longer needed so this project is not needed, for now. I'm just leaving it just in case I need it later. You can just place the CAN-X.exe file anywhere on your computer and run it.
 
+## CAN Jammer
+I have a new project in mind called the CAN Jammer. It will help develop a gateway type of interfaces.
 
+* I've made interfaces to work with the factory radio. I have to fake the radio into thinking it's in reverse in order to turn on the backup camera input even though the vehicle is driving forward. Video in motion as they would call it.
+* I've had to fake the factory radio into Satellite radio mode in order to get BT audio to play through the radio. (This was before BT was available in factory radios)
+* Adding aftermarket amplifiers to the factory audio system. The audio output from the radio was a fixed level but CAN messages controlled the volume/fading at the factory amplifier. I'd just use the same CAN messages to control an audio controller in the aftermarket interface that sent audio signals to the aftermarket amplifier.
+
+Though using a single CAN bus analyzer with was doable to design these types of interfaces, it took time to figure out which side, Node or vehicle, was sending the CAN messages. 
+
+So, I'm trying to work with a few companies to get my hands on a dual CAN bus device. It will be designed to go in between a CAN node of interest and the rest of the other Nodes, which will act as a gateway. 
+* You can see which side the CAN ID's is coming from instantly. 
+   * This makes it easier to see if the Node in interest is sending the CAN message or it is receiving the CAN message. 
+* You can block certain CAN ID's from passing through on either side.
+* You can modify bits/bytes of certain CAN ID's as they are passing through the CAN Jammer.
 
 
