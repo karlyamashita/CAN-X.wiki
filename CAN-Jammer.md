@@ -24,6 +24,6 @@ Right now I'm trying to work with a few companies to get my hands on a dual CAN 
 <img width="1400" alt="Image" src="https://github.com/user-attachments/assets/773870bf-7f0d-4879-8636-c9fcb9a15790" />
 
 #### Update
-9-8-2025 - I have working FW on a USBCAN-2A dual CAN device.
+9-8-2025 - I have working FW on a USBCAN-2A dual CAN device. Once a majority of CAN-X is working for this CAN Jammer, then I can release the FW.
 
 
