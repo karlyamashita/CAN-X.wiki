@@ -21,6 +21,8 @@ So the CAN Jammer was in the back of my mind for many years. So now that there a
 Right now I'm trying to work with a few companies to get my hands on a dual CAN bus device to test with. I've contact some, but they use NXP, GD105RB or some other kind of microcontroller. One company has a STM32G474xx and I'm trying to get around the export/tariffs issue which doesn't allow them to ship to USA.   
 
 
+<img width="1400" height="504" alt="Image" src="https://github.com/user-attachments/assets/773870bf-7f0d-4879-8636-c9fcb9a15790" />
+
 #### Update
 9-8-2025 - I have working FW on a USBCAN-2A dual CAN device.
 
