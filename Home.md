@@ -47,6 +47,14 @@ In the future I will be working on a `CAN-X Pro` version of software with the be
 ### What is being worked on next
 * `AutoTx` transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
 * When buffer runs out, it is supposed to delete the 1st row (bump it out). However it seems to delete all messages.
+* Add the ability to filter on certain CAN ID's
+* Support multiple CANable devices at once. 
+* Support CAN devices that have dual CAN bus support.
+  * These devices will need custom firmware to work with CAN-X
+* Support CANable V2.0 with FDCAN. STM32G431 variant. 
+* Work on range of bits for signal names. 
+  * An example would be for `System Power Mode` where cars have 4 key positions, 0:Off, 1:Accessory, 2: Ignition, 3:Crank. 
+  * This usually uses 2 bits in the CAN data. CAN-X Pro will show the name (user creates string name) of the key position it is in.
 
 ### Firmware for STM32F072C8
 updated 8/18/2025<br>
