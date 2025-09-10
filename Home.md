@@ -54,7 +54,7 @@ In the future I will be working on a `CAN-X Pro` version of software with the be
 * Support CANable V2.0 with FDCAN. STM32G431 variant. 
 * Work on range of bits for signal names. 
   * An example would be for `System Power Mode` where cars have 4 key positions, 0:Off, 1:Accessory, 2: Ignition, 3:Crank. 
-  * This usually uses 2 bits in the CAN data. CAN-X Pro will show the name (user creates string name) of the key position it is in.
+  * This usually uses 2 bits in the CAN data. The Message Monitor in CAN-X will show the name (user creates string name) of the key position it is in.
 * Import DBC files.
 
 ### Firmware for STM32F072C8
