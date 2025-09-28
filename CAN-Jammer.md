@@ -18,7 +18,7 @@ So the CAN Jammer was in the back of my mind for many years. So now that there a
   * Maybe the factory radio needs to see the vehicle in park in order for it to allow you to enter navigation destination. Now you can override the CAN message and send a park message while still driving.
 
 
-#### Update
+#### Current Status
 9-28-2025 - I have been working with dual CAN interface that uses an STM32F405RG. Check it out [CAN_Jammer_STM32F405RG](https://github.com/karlyamashita/CAN_Jammer_STM32F405RG)
 
 
