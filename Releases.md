@@ -1,0 +1,1 @@
+https://github.com/karlyamashita/CAN-X/releases
