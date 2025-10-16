@@ -41,6 +41,7 @@ In the future I will be working on a `CAN-X Pro` version of software with the be
 * You can Save the received messages as a CSV file which you can open in Excel for viewing. 
 * I finally got the cells that have data changing, highlight in green for a brief second. That makes it easier to spot what data is changing as shown below.
  * When connecting to device, queries for version, hardware and apb1 frequency. When device replies, info is shown in status bar.
+ * Support CAN devices that have dual CAN bus support. These devices have one STM32 that uses 2 CAN controllers. See [CAN Jammer project](https://github.com/karlyamashita/CAN_Jammer_STM32F405RG).
 
 <img width="1259" height="*" alt="Image" src="https://github.com/user-attachments/assets/afd29cf9-de79-42e6-9967-d92ae0aef776" />
 
@@ -48,9 +49,7 @@ In the future I will be working on a `CAN-X Pro` version of software with the be
 * `AutoTx` transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
 * When buffer runs out, it is supposed to delete the 1st row (bump it out). However it seems to delete all messages.
 * Add the ability to filter on certain CAN ID's
-* Support multiple CANable devices at once. 
-* Support CAN devices that have dual CAN bus support.
-  * These devices will need custom firmware to work with CAN-X
+* Support multiple CANable devices at once.  
 * Support CANable V2.0 with FDCAN. STM32G431 variant. 
 * Work on range of bits for signal names. 
   * An example would be for `System Power Mode` where cars have 4 key positions, 0:Off, 1:Accessory, 2: Ignition, 3:Crank. 
