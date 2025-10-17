@@ -49,7 +49,7 @@ In the future I will be working on a `CAN-X Pro` version of software with the be
 * `AutoTx` transmit timing is not accurate. Depending on the rate the messages are being sent, they lag about 40ms ~ 100ms or more. 
 * When buffer runs out, it is supposed to delete the 1st row (bump it out). However it seems to delete all messages.
 * Add the ability to filter on certain CAN ID's
-* Support multiple CANable devices at once.  
+* Support multiple CANable devices at once like the Innomaker USB2CAN-X2.  
 * Support CANable V2.0 with FDCAN. STM32G431 variant. 
 * Work on range of bits for signal names. 
   * An example would be for `System Power Mode` where cars have 4 key positions, 0:Off, 1:Accessory, 2: Ignition, 3:Crank. 
